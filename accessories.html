@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Accessories | Shahanas Designing</title>
+  <meta name="description" content="Discover handcrafted jewellery, elegant bangles, silk scarves and designer bags at Shahanas Designing." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar scrolled" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">
+        <span class="logo-s">𝒮</span>
+        <div class="logo-text">
+          <span class="logo-name">Shahanas</span>
+          <span class="logo-tagline">Designing</span>
+        </div>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="index.html#collections" class="nav-link">Collections</a></li>
+        <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="nav-icon-btn" id="searchBtn" aria-label="Search">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        </button>
+        <button class="nav-icon-btn" id="cartBtn" aria-label="Cart">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+          <span class="cart-badge" id="cartBadge">0</span>
+        </button>
+        <button class="nav-hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== CATEGORY HERO ===== -->
+  <div class="category-hero" style="background-image:url('category_accessories_1784835276496.jpg')">
+    <div class="category-hero-overlay"></div>
+    <div class="category-hero-content">
+      <p class="section-eyebrow">✦ Accessories Collection ✦</p>
+      <h1 class="category-hero-title">Accessories</h1>
+      <p class="category-hero-desc">Discover handcrafted jewellery, elegant bangles, silk scarves and designer handbags to complete every look.</p>
+      <a href="index.html#collections" class="btn btn-outline" style="margin-top:1.5rem;">← Back to Collections</a>
+    </div>
+  </div>
+
+  <!-- ===== PRODUCTS ===== -->
+  <section class="category-section" style="padding-top:3.5rem;" id="products">
+    <div class="container">
+
+      <!-- Breadcrumb -->
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="index.html">Home</a>
+        <span class="bc-sep">›</span>
+        <a href="index.html#collections">Collections</a>
+        <span class="bc-sep">›</span>
+        <span>Accessories</span>
+      </nav>
+
+      <!-- Sub-filters -->
+      <div class="category-filters">
+        <button class="cat-filter active" id="filter-all" onclick="setCatFilter(this,'all')">All Accessories</button>
+        <button class="cat-filter" id="filter-jewellery" onclick="setCatFilter(this,'jewellery')">Jewellery</button>
+        <button class="cat-filter" id="filter-bangles" onclick="setCatFilter(this,'bangles')">Bangles</button>
+        <button class="cat-filter" id="filter-scarves" onclick="setCatFilter(this,'scarves')">Scarves</button>
+        <button class="cat-filter" id="filter-bags" onclick="setCatFilter(this,'bags')">Bags</button>
+      </div>
+
+      <!-- Results count -->
+      <p class="results-count" id="resultsCount"></p>
+
+      <!-- Products Grid -->
+      <div class="products-grid" id="productsGrid"></div>
+
+    </div>
+  </section>
+
+  <!-- ===== OTHER CATEGORIES CTA ===== -->
+  <section class="other-cats-strip">
+    <div class="container">
+      <p class="section-eyebrow" style="text-align:center;margin-bottom:1.5rem;">Also Explore</p>
+      <div class="other-cats-grid">
+        <a href="dress-materials.html" class="other-cat-card">
+          <img src="category_dress_1784835260650.jpg" alt="Dress Materials" />
+          <div class="other-cat-overlay">
+            <span>Dress Materials →</span>
+          </div>
+        </a>
+        <a href="perfumes.html" class="other-cat-card">
+          <img src="category_perfumes_1784835286232.jpg" alt="Perfumes" />
+          <div class="other-cat-overlay">
+            <span>Perfumes →</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo" style="margin-bottom:1rem;display:inline-flex;">
+            <span class="logo-s">𝒮</span>
+            <div class="logo-text">
+              <span class="logo-name">Shahanas</span>
+              <span class="logo-tagline">Designing</span>
+            </div>
+          </a>
+          <p class="footer-about">Your premium destination for dress materials, accessories, and signature perfumes. Elegance redefined.</p>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-heading">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html#collections">Collections</a></li>
+            <li><a href="index.html#about">About Us</a></li>
+            <li><a href="index.html#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-heading">Categories</h4>
+          <ul class="footer-links">
+            <li><a href="dress-materials.html">Dress Materials</a></li>
+            <li><a href="accessories.html">Accessories</a></li>
+            <li><a href="perfumes.html">Perfumes</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-heading">Customer Care</h4>
+          <ul class="footer-links">
+            <li><a href="#">FAQ</a></li>
+            <li><a href="#">Shipping Policy</a></li>
+            <li><a href="#">Returns & Exchange</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Shahanas Designing. All rights reserved. Made with ❤️</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Cart Sidebar -->
+  <div class="cart-sidebar" id="cartSidebar">
+    <div class="cart-header">
+      <h3>Your Cart</h3>
+      <button class="cart-close" id="cartClose" onclick="toggleCart(false)">✕</button>
+    </div>
+    <div class="cart-items" id="cartItems">
+      <p class="cart-empty">Your cart is empty.<br />Start shopping! ✨</p>
+    </div>
+    <div class="cart-footer" id="cartFooter" style="display:none">
+      <div class="cart-total">Total: <strong id="cartTotal">₹0</strong></div>
+      <button class="btn btn-primary" style="width:100%" onclick="handleCheckout()">Checkout</button>
+    </div>
+  </div>
+  <div class="cart-backdrop" id="cartBackdrop" onclick="toggleCart(false)"></div>
+  <div class="toast" id="toast"></div>
+
+  <script src="app.js"></script>
+  <script>
+    renderCategoryPage('accessories');
+  </script>
+</body>
+</html>
